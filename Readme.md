@@ -53,11 +53,11 @@ This project is license under the MIT License.
 Check another interesting projects I have!
 
 #### Battery Charge Limit Controller
- - [Take a Look!] (https://github.com/SamuelPinaLopes/battery-charge-limit-control)
+ - [Take a Look!](https://github.com/SamuelPinaLopes/battery-charge-limit-control)
 #### Hyprland Dotfiles
- - [Take a Look!] (https://github.com/SamuelPinaLopes/hyprland-dotfiles)
+ - [Take a Look!](https://github.com/SamuelPinaLopes/hyprland-dotfiles)
 #### Move folders
- - [Take a Look!] (https://github.com/SamuelPinaLopes/move-folders)
+ - [Take a Look!](https://github.com/SamuelPinaLopes/move-folders)
 
 ## Let's Connect!
 
