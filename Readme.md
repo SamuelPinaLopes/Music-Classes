@@ -1,7 +1,4 @@
-# David Music Class
-
-![Version] ()
-![License] ()
+# Music Class Website
 
 > This is an site example for online classes made specially for music classes.
 
@@ -26,10 +23,6 @@
 - **Code Editor:** Zed
 - **Version Control:** Git and Github
 - **OS:** Arch Linux - Hyprland
-
-## Screenshots
-
-![David Music classes - Website screenshots] ()
 
 ## Project Structure
 
