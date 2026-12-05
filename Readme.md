@@ -46,7 +46,7 @@ If you want to contrinbuit to this project hit me up!
 
 ## License
 
-This project is license under the MIT License.
+This project is license under the [MIT License.](LICENSE)
 
 ## My Repositories
 
